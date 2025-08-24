@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0d192bff;
+}
+
+main {
+    width: 85%;
+    max-width: 22rem;
+    margin: 8rem auto;
+    padding: 1.3rem 0 1.5rem;
+    background-color: #14253dff;
+    border-radius: 1rem;
+    box-shadow: 0 2rem 0 1rem #0c1729, 0 2rem 0 3rem rgba(12, 23, 41, 0.1);
+}
+
+.container {
+    width: 87%;
+    margin: auto;
+    font-family: 'Outfit', sans-serif;
+}
+
+.images {
+    width: fit-content;
+    height: fit-content;
+    border-radius: 0.5rem;
+    position: relative;
+    display: inline-block;
+}
+
+#equilibrium {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+
+.images::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 255, 247, 0.5);
+    border-radius: 0.5rem;
+    z-index: -1000;
+    cursor: pointer;
+}
+
+#eye-icon {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1000;
+    cursor: pointer;
+}
+
+.images:hover #eye-icon {
+    z-index: 2000;
+}
+
+.images:hover::after {
+    z-index: 1000;
+}
+
+h1 {
+    width: fit-content;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+h1:hover {
+    color: #00fff7ff;
+}
+
+.container .description {
+    color: #8bacdaff;
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.5rem;
+}
+
+.details {
+    padding: 1.5rem 0;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    border-bottom: 1px solid rgba(139, 172, 218, 0.2);
+}
+
+.details div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.currency {
+    width: 100%;
+}
+
+.currency p {
+    color: #00fff7ff;
+    width: max-content;
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.time p {
+    color: #8bacdaff;
+    width: max-content;
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.creator-info {
+    padding: 1rem 0 0;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 0.9rem;
+}
+
+.creator-info img {
+    width: 2rem;
+    border-radius: 50%;
+    border: 1px solid white;
+}
+
+.creator-info p {
+    color: #8bacdaff;
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.creator-info a {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.creator-info a:hover {
+    color: #00fff7ff;
+}
+
+.attribution {
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
